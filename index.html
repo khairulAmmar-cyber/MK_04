@@ -1,108 +1,251 @@
 <!DOCTYPE html>
-<html lang="ms">
+<html lang="en">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Landing Page - Amali MK04</title>
 
+  <title>Creative Studio | MK04</title>
+
+  
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+
+  <nav class="navbar navbar-expand-lg navbar-light custom-navbar">
     <div class="container">
-      <a class="navbar-brand fw-bold" href="#">ZicheryWeb</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+
+      <a class="navbar-brand fw-bold" href="#">
+        <span class="brand-icon">✦</span> CreativeStudio
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+        aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+
         <span class="navbar-toggler-icon"></span>
       </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto">
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+
           <li class="nav-item">
-            <a class="nav-link active" href="#hero">Utama</a>
+            <a class="nav-link active" href="#home">Home</a>
           </li>
+
           <li class="nav-item">
-            <a class="nav-link" href="#perkhidmatan">Perkhidmatan</a>
+            <a class="nav-link" href="#services">Services</a>
           </li>
+
           <li class="nav-item">
-            <a class="nav-link" href="#hubungi">Hubungi</a>
+            <a class="nav-link" href="#about">About</a>
           </li>
+
+          <li class="nav-item">
+            <a class="nav-link contact-btn" href="#contact">
+              Contact Us
+            </a>
+          </li>
+
         </ul>
       </div>
     </div>
   </nav>
 
-  <section id="hero" class="bg-light py-5 border-bottom">
-    <div class="container py-4">
-      <div class="p-5 bg-white rounded-3 shadow-sm">
-        <h1 class="display-5 fw-bold">Bina Antara Muka Responsif dengan Bootstrap</h1>
-        <p class="col-md-8 fs-5 text-muted mt-3">
-          Halaman pendaratan ringkas menggunakan sistem grid 12 lajur, kontena, dan komponen asas
-          supaya paparan kekal kemas di desktop, tablet, dan telefon pintar.
-        </p>
-        <a href="#perkhidmatan" class="btn btn-primary btn-lg mt-2">Lihat Perkhidmatan</a>
-      </div>
-    </div>
-  </section>
 
-  <section id="perkhidmatan" class="container my-5">
-    <div class="text-center mb-4">
-      <h2 class="fw-bold">Perkhidmatan Kami</h2>
-      <p class="text-muted">3 kad perkhidmatan menggunakan grid responsif (4 + 4 + 4 = 12 lajur)</p>
-    </div>
 
-    <div class="row g-4">
-
-      <div class="col-12 col-md-4">
-        <div class="card h-100 shadow-sm border-0">
-          <div class="card-body">
-            <span class="badge bg-primary mb-2">Perkhidmatan 1</span>
-            <h5 class="card-title fw-bold">Reka Bentuk Web Responsif</h5>
-            <p class="card-text text-muted">
-              Menyusun struktur halaman menggunakan kontena, baris, dan lajur agar mudah dibaca pada semua saiz skrin.
-            </p>
-            <a href="#" class="btn btn-outline-primary btn-sm">Ketahui Lanjut</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-12 col-md-4">
-        <div class="card h-100 shadow-sm border-0">
-          <div class="card-body">
-            <span class="badge bg-success mb-2">Perkhidmatan 2</span>
-            <h5 class="card-title fw-bold">Komponen UI Moden</h5>
-            <p class="card-text text-muted">
-              Mengintegrasikan navbar, butang, dan kad siap guna untuk mempercepatkan pembangunan antara muka.
-            </p>
-            <a href="#" class="btn btn-outline-success btn-sm">Ketahui Lanjut</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-12 col-md-4">
-        <div class="card h-100 shadow-sm border-0">
-          <div class="card-body">
-            <span class="badge bg-warning text-dark mb-2">Perkhidmatan 3</span>
-            <h5 class="card-title fw-bold">Pengujian Skrin Pelbagai Saiz</h5>
-            <p class="card-text text-muted">
-              Menguji susun atur menggunakan Developer Tools untuk memastikan kad bertindan menegak di telefon pintar.
-            </p>
-            <a href="#" class="btn btn-outline-warning btn-sm text-dark">Ketahui Lanjut</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <footer id="hubungi" class="bg-dark text-white text-center py-3 mt-5">
+  <section class="hero-section" id="home">
     <div class="container">
-      <small>DFK20013 Web Design Technology &bull; MK04</small>
+      <div class="row align-items-center">
+
+        <div class="col-lg-7">
+
+          <span class="hero-label">
+            ✨ CREATIVE IDEAS, BETTER RESULTS
+          </span>
+
+          <h1 class="hero-title">
+            Let's Create Something
+            <span>Beautiful.</span>
+          </h1>
+
+          <p class="hero-description">
+            We provide creative solutions to help you
+            build your ideas, improve your skills and
+            create something amazing.
+          </p>
+
+          <a href="#services" class="btn hero-btn">
+            Explore Services →
+          </a>
+
+        </div>
+
+        <div class="col-lg-5 text-center mt-5 mt-lg-0">
+
+          <div class="hero-art">
+            <div class="art-circle">✦</div>
+            <div class="art-text">
+              <h2>Think.</h2>
+              <h2>Create.</h2>
+              <h2>Inspire.</h2>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
     </div>
+  </section>
+
+
+
+  <section class="services-section" id="services">
+
+    <div class="container">
+
+      <div class="section-heading text-center">
+
+        <span class="small-heading">WHAT WE DO</span>
+
+        <h2>Our Creative Services</h2>
+
+        <p>
+          Discover our services and explore new possibilities.
+        </p>
+
+      </div>
+
+
+      <div class="row g-4">
+
+      
+        <div class="col-12 col-md-6 col-lg-4">
+
+          <div class="service-card card-one">
+
+            <div class="service-icon">🎨</div>
+
+            <span class="service-number">01</span>
+
+            <h4>Graphic Design</h4>
+
+            <p>
+              Create beautiful and attractive designs
+              for posters, logos and digital content.
+            </p>
+
+            <a href="#contact" class="service-link">
+              Learn More →
+            </a>
+
+          </div>
+
+        </div>
+
+
+      
+        <div class="col-12 col-md-6 col-lg-4">
+
+          <div class="service-card card-two">
+
+            <div class="service-icon">💻</div>
+
+            <span class="service-number">02</span>
+
+            <h4>Web Development</h4>
+
+            <p>
+              Build modern, responsive and user-friendly
+              websites using the latest technologies.
+            </p>
+
+            <a href="#contact" class="service-link">
+              Learn More →
+            </a>
+
+          </div>
+
+        </div>
+
+
+        
+        <div class="col-12 col-md-6 col-lg-4">
+
+          <div class="service-card card-three">
+
+            <div class="service-icon">📱</div>
+
+            <span class="service-number">03</span>
+
+            <h4>Digital Marketing</h4>
+
+            <p>
+              Promote your brand and reach more people
+              through creative digital strategies.
+            </p>
+
+            <a href="#contact" class="service-link">
+              Learn More →
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  
+  <section class="about-section" id="about">
+
+    <div class="container text-center">
+
+      <span class="small-heading">ABOUT US</span>
+
+      <h2>Ideas Make Things Possible.</h2>
+
+      <p>
+        CreativeStudio is a creative platform focused on
+        design, technology and digital innovation.
+        We believe every great idea starts with creativity.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  
+  <footer id="contact">
+
+    <div class="container text-center">
+
+      <h4>CreativeStudio ✦</h4>
+
+      <p>
+        Turning creative ideas into reality.
+      </p>
+
+      <p class="copyright">
+        © 2026 CreativeStudio. All Rights Reserved.
+      </p>
+
+    </div>
+
   </footer>
 
+
+  
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 
 </html>
